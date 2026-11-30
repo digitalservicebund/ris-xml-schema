@@ -3,7 +3,7 @@ fileignoreconfig:
     allowed_patterns:
       - secrets
       - Secrets
-  - filename: xsd/README-de.md
+  - filename: schema/README-de.md
     allowed_patterns:
       - 'https://gitlab\.opencode\.de/\S+'
   - filename: LICENSE
@@ -12,7 +12,7 @@ fileignoreconfig:
   - filename: SECURITY.md
     allowed_patterns:
       - "public key"
-  - filename: xsd/akn/akomantoso30.xsd
+  - filename: schema/akn/akomantoso30.xsd
     allowed_patterns:
       - keyword
       - passive

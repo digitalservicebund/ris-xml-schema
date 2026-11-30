@@ -4,28 +4,28 @@ This repo contains the XML-Schema files for the XML-files produced by the Rechts
 
 ## Getting started
 
-| schema file                                                                                  | namespace                                            | description                                                                       |
-| -------------------------------------------------------------------------------------------- | ---------------------------------------------------- | --------------------------------------------------------------------------------- |
-| [xsd/ris](./xsd/ris)                                                                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Schema files for all elements and types in the ris namespace                      |
-| [xsd/adm.xsd](./xsd/adm.xsd)                                                                 | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for verwaltungsvorschriften. (You should validate against this one)        |
-| [xsd/adm-metadata.xsd](./xsd/adm-metadata.xsd)                                               | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to verwaltungsvorschriften     |
-| [xsd/caselaw-decision.xsd](./xsd/caselaw-decision.xsd)                                       | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for caselaw decisions. (You should validate against this one)              |
-| [xsd/caselaw-decision-metadata.xsd](./xsd/caselaw-decision-metadata.xsd)                     | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to caselaw decisions           |
-| [xsd/caselaw-pending-proceeding.xsd](./xsd/caselaw-pending-proceeding.xsd)                   | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for caselaw pending-proceeding. (You should validate against this one)     |
-| [xsd/caselaw-pending-proceeding-metadata.xsd](./xsd/caselaw-pending-proceeding-metadata.xsd) | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to caselaw pending-proceedings |
-| [xsd/literature-sli.xsd](./xsd/literature-sli.xsd)                                           | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for SLIs. (You should validate against this one)                           |
-| [xsd/literature-sli-metadata.xsd](./xsd/literature-sli-metadata.xsd)                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to SLIs                        |
-| [xsd/literature-uli.xsd](./xsd/literature-uli.xsd)                                           | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for ULIs. (You should validate against this one)                           |
-| [xsd/literature-uli-metadata.xsd](./xsd/literature-uli-metadata.xsd)                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to ULIs                        |
-| [xsd/literature-uli-metadata.xsd](./xsd/literature-uli-metadata.xsd)                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to ULIs                        |
-| [xsd/norm-\*.xsd](./xsd/)                                                                    | `http://rechtsinformationen.bund.de/schema/norm/0.1` | Schemas for norms (see documentation in [German](./xsd/README-de.md#normen))      |
+| schema file                                                                                      | namespace                                            | description                                                                       |
+| ------------------------------------------------------------------------------------------------ | ---------------------------------------------------- | --------------------------------------------------------------------------------- |
+| [schema/ris](schema/ris)                                                                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Schema files for all elements and types in the ris namespace                      |
+| [schema/adm.xsd](schema/adm.xsd)                                                                 | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for verwaltungsvorschriften. (You should validate against this one)        |
+| [schema/adm-metadata.xsd](schema/adm-metadata.xsd)                                               | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to verwaltungsvorschriften     |
+| [schema/caselaw-decision.xsd](schema/caselaw-decision.xsd)                                       | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for caselaw decisions. (You should validate against this one)              |
+| [schema/caselaw-decision-metadata.xsd](schema/caselaw-decision-metadata.xsd)                     | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to caselaw decisions           |
+| [schema/caselaw-pending-proceeding.xsd](schema/caselaw-pending-proceeding.xsd)                   | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for caselaw pending-proceeding. (You should validate against this one)     |
+| [schema/caselaw-pending-proceeding-metadata.xsd](schema/caselaw-pending-proceeding-metadata.xsd) | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to caselaw pending-proceedings |
+| [schema/literature-sli.xsd](schema/literature-sli.xsd)                                           | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for SLIs. (You should validate against this one)                           |
+| [schema/literature-sli-metadata.xsd](schema/literature-sli-metadata.xsd)                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to SLIs                        |
+| [schema/literature-uli.xsd](schema/literature-uli.xsd)                                           | `http://docs.oasis-open.org/legaldocml/ns/akn/3.0`   | Schema for ULIs. (You should validate against this one)                           |
+| [schema/literature-uli-metadata.xsd](schema/literature-uli-metadata.xsd)                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to ULIs                        |
+| [schema/literature-uli-metadata.xsd](schema/literature-uli-metadata.xsd)                         | `http://rechtsinformationen.bund.de/schema/ris/0.1`  | Restrictions for the ris namespace that only apply to ULIs                        |
+| [schema/norm-\*.xsd](schema)                                                                     | `http://rechtsinformationen.bund.de/schema/norm/0.1` | Schemas for norms (see documentation in [German](schema/README-de.md#normen))     |
 
 ## Usage
 
 ### Checking the schema against the examples
 
 ```bash
-xmllint --noout --schema xsd/caselaw-decision.xsd samples/caselaw/decision/*.xml
+xmllint --noout --schema schema/caselaw-decision.xsd samples/caselaw/decision/*.xml
 ```
 
 ### Git Hooks

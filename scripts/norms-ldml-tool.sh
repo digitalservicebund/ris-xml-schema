@@ -79,26 +79,26 @@ format_generated_files() (
 )
 
 patch_schemas() {
-    log "Copy generated schemas to $ROOT_DIR/xsd"
-    mkdir -p "$ROOT_DIR/xsd"
-    rm -rf "$ROOT_DIR/xsd/legalDocML.de"
-    cp -rv "$OUTPUT_DIR/." "$ROOT_DIR/xsd/"
+    log "Copy generated schemas to $ROOT_DIR/schema"
+    mkdir -p "$ROOT_DIR/schema"
+    rm -rf "$ROOT_DIR/schema/legalDocML.de"
+    cp -rv "$OUTPUT_DIR/." "$ROOT_DIR/schema/"
     success "Patch completed successfully"
 }
 
-# Validates samples/norms/<name>/*.xml against xsd/norm-<name>.xsd and norm.sch.xsl
+# Validates samples/norms/<name>/*.xml against schema/norm-<name>.xsd and norm.sch.xsl
 verify_samples() {
     local file xsd ids imports wrapper="$TEMP_DIR/wrapper.xsd" report="$TEMP_DIR/report.svrl"
     log "Verify samples in $ROOT_DIR/samples/norms"
     for file in "$ROOT_DIR"/samples/norms/*/*.xml; do
         # akn:proprietary is a strict wildcard, so the metadata schemas have to be imported as well
         imports=
-        for xsd in "$ROOT_DIR/xsd/norm-$(basename "$(dirname "$file")").xsd" "$ROOT_DIR"/xsd/legalDocML.de/*-metadaten-*.xsd; do
+        for xsd in "$ROOT_DIR/schema/norm-$(basename "$(dirname "$file")").xsd" "$ROOT_DIR"/schema/legalDocML.de/*-metadaten-*.xsd; do
             imports+="<xs:import namespace=\"$(xmllint --xpath 'string(/*/@targetNamespace)' "$xsd")\" schemaLocation=\"$xsd\"/>"
         done
         echo "<xs:schema xmlns:xs=\"http://www.w3.org/2001/XMLSchema\">$imports</xs:schema>" > "$wrapper"
         xmllint --noout --schema "$wrapper" "$file"
-        java -jar /opt/saxon/saxon-he-13.0.jar -s:"$file" -xsl:"$ROOT_DIR/xsd/norm.sch.xsl" -o:"$report"
+        java -jar /opt/saxon/saxon-he-13.0.jar -s:"$file" -xsl:"$ROOT_DIR/schema/norm.sch.xsl" -o:"$report"
         ids=$(xmllint --xpath "//*[local-name()='failed-assert'][@role='error' or @role='fatal']/@id" "$report" 2>/dev/null || true)
         [[ -z $ids ]] || { echo "$ids" >&2; error "Schematron validation failed for $file"; return 1; }
     done
@@ -106,11 +106,11 @@ verify_samples() {
 }
 
 verify_schemas() (
-    log "Verify schemas in $ROOT_DIR/xsd"
+    log "Verify schemas in $ROOT_DIR/schema"
     cd "$OUTPUT_DIR"
     # Verifies that the generated schemas are equivalent to the ones in the output directory
     find . -type f -exec sha256sum {} + > "$TEMP_DIR/checksums"
-    if ! (cd "$ROOT_DIR/xsd" && sha256sum --check "$TEMP_DIR/checksums"); then
+    if ! (cd "$ROOT_DIR/schema" && sha256sum --check "$TEMP_DIR/checksums"); then
         {
             echo
             error "VERIFICATION FAILED: Generated schemas are out of date."
@@ -134,7 +134,7 @@ PATCHES_DIR="$ROOT_DIR/scripts/ldmlde-patches"
 SOURCE_DIR=/opt/ldml-de/Grammatiken
 TEMP_DIR=$(mktemp -d)
 trap 'rm -rf "$TEMP_DIR"' EXIT
-OUTPUT_DIR="$TEMP_DIR/xsd"
+OUTPUT_DIR="$TEMP_DIR/schema"
 
 mkdir -p "$OUTPUT_DIR/legalDocML.de"
 

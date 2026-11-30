@@ -22,9 +22,9 @@ Aus LegalDocML.de wurden nur die folgenden XML-Schemata übernommen:
   - `legalDocML.de-frbr-metadaten-facetten-konsolidierte-fassung.sch`
   - `legalDocML.de.sch`
 
-Durch Anwendung der `.xsl`-Dateien in [`scripts/ldmlde-patches`](../../scripts/ldmlde-patches) auf die entsprechenden `.xsd`- und `.sch`-Dateien wurden die entsprechenden `.xsd`- und `.sch`-Dateien für das Rechtsinformationsportal erzeugt (mittels [`norms-ldml-tool.sh`](../scripts/norms-ldml-tool.sh)). Diese Dateien sind in [`xsd/norm-*`](../../xsd) abgelegt.
+Durch Anwendung der `.xsl`-Dateien in [`scripts/ldmlde-patches`](../scripts/ldmlde-patches) auf die entsprechenden `.xsd`- und `.sch`-Dateien wurden die entsprechenden `.xsd`- und `.sch`-Dateien für das Rechtsinformationsportal erzeugt (mittels [`norms-ldml-tool.sh`](../scripts/norms-ldml-tool.sh)). Diese Dateien sind in diesem Verzeichnis abgelegt.
 
-Das XML-Schemata von LegalDocML.de ist umfangreich und für das Rechtsinformationsportal wurden nur die relevanten Typen übernommen.
+Das XML-Schema von LegalDocML.de ist umfangreich und für das Rechtsinformationsportal wurden nur die relevanten Typen übernommen.
 
 ### Anpassungen der Namespace-URIs
 
@@ -58,7 +58,7 @@ Hintergrund: In den Bestandsdaten enthalten Gliederungselemente teils freien Tex
 
 ### Erlauben von `akn:blockList` in `akn:note`
 
-Innerhalb von `akn:note` wurden `akn:blockList` erlaubt. Hintergrund: Innerhalb der Bestandsdaten existieren verschalchtelte Aufzählungen, die eine entsprechende Key-Value Struktur erfordern.
+Innerhalb von `akn:note` wurden `akn:blockList` erlaubt. Hintergrund: Innerhalb der Bestandsdaten existieren verschachtelte Aufzählungen, die eine entsprechende Key-Value Struktur erfordern.
 
 ### Schemata aktualisieren und prüfen
 
@@ -80,8 +80,8 @@ Der Pre-Commit-Hook führt `verify-ldml` bei Änderungen an betroffenen Dateien 
 
 `verify-ldml` validiert zusätzlich alle Beispieldateien in [`samples/norms`](../samples/norms) (`samples/norms/<name>/*.xml`):
 
-- gegen das XSD `xsd/norm-<name>.xsd` (die Metadaten-Schemata aus `xsd/legalDocML.de` werden dafür zusätzlich importiert, da `akn:proprietary` einen strikten Wildcard enthält) und
-- gegen die Schematron-Regeln `xsd/norm.sch.xsl`.
+- gegen das XSD `schema/norm-<name>.xsd` (die Metadaten-Schemata aus `schema/legalDocML.de` werden dafür zusätzlich importiert, da `akn:proprietary` einen strikten Wildcard enthält) und
+- gegen die Schematron-Regeln `schema/norm.sch.xsl`.
 
 Schematron-Verstöße mit der Rolle `error` oder `fatal` führen zu Exit-Code 1, Warnungen (`warn`) werden nicht berücksichtigt.
 Die Prüfung läuft nur über `make -C scripts verify-ldml` bzw. die GitHub Action `verify-norms-schemas`.

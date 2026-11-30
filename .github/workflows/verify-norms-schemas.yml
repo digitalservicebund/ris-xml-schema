@@ -8,13 +8,13 @@ on:
     branches: [main]
     paths:
       - "scripts/**"
-      - "xsd/norm*"
+      - "schema/norm*"
       - "samples/norms/**"
   pull_request:
     branches: [main]
     paths:
       - "scripts/**"
-      - "xsd/norm*"
+      - "schema/norm*"
       - "samples/norms/**"
 
 jobs:
@@ -36,6 +36,6 @@ jobs:
       - name: Run verify-norms-schemas
         run: |
           docker run --rm \
-            -v "$GITHUB_WORKSPACE/xsd:/workspace/xsd:ro" \
+            -v "$GITHUB_WORKSPACE/schema:/workspace/schema:ro" \
             -v "$GITHUB_WORKSPACE/samples:/workspace/samples:ro" \
             verify-norms-schemas verify-ldml

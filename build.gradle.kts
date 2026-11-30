@@ -20,7 +20,7 @@ tasks.named<Jar>("jar") {
     description = "Copies the schema files into the jar."
     group = "build"
 
-    from("xsd") {
+    from("schema") {
         include("**/*.xsd", "**/*.sch", "**/*.xsl")
         into("schema")
     }

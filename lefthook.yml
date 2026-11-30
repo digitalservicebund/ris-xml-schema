@@ -15,7 +15,7 @@ pre-commit:
       tags: test
       glob:
         - "scripts/**"
-        - "xsd/norm*"
+        - "schema/norm*"
       run: make -C scripts verify-ldml
 pre-push:
   parallel: true

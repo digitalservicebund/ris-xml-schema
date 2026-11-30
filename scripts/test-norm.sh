@@ -15,7 +15,7 @@ fi
 
 SCRIPTS_DIR=$(dirname "$(realpath "$0")")
 ROOT_DIR=$(realpath "$SCRIPTS_DIR/..")
-XSD_DIR=$(realpath "$ROOT_DIR/xsd")
+SCHEMA_DIR=$(realpath "$ROOT_DIR/schema")
 
 TEMP_DIR=$(mktemp -d)
 trap 'rm -rf "$TEMP_DIR"' EXIT
@@ -33,7 +33,7 @@ if [ ! -d "$SAXON_DIR" ]; then
     rm "$PERSISTENT_TEMP_DIR/SaxonHE13-0J.zip"
 fi
 
-SCHEMATRON_XSL="$XSD_DIR/norm.sch.xsl"
+SCHEMATRON_XSL="$SCHEMA_DIR/norm.sch.xsl"
 
 # Since xmllint can only validate against a single schema, we'll need to create temporary
 # schemas that combine all other schemas.
@@ -43,15 +43,15 @@ cat > "$REGELUNGSTEXT_COMBINED_XSD" <<EOF
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <xs:import
     namespace="http://rechtsinformationen.bund.de/schema/norm/0.1"
-    schemaLocation="$XSD_DIR/norm-regelungstext.xsd"
+    schemaLocation="$SCHEMA_DIR/norm-regelungstext.xsd"
   />
   <xs:import
     namespace="http://MetadatenRegelungstext.LegalDocML.de/1.9/"
-    schemaLocation="$XSD_DIR/legalDocML.de/legalDocML.de-metadaten-regelungstext.xsd"
+    schemaLocation="$SCHEMA_DIR/legalDocML.de/legalDocML.de-metadaten-regelungstext.xsd"
   />
   <xs:import
     namespace="http://rechtsinformationen.bund.de/schema/norm-metadata/0.1"
-    schemaLocation="$XSD_DIR/norm-metadata.xsd"
+    schemaLocation="$SCHEMA_DIR/norm-metadata.xsd"
   />
 </xs:schema>
 EOF
@@ -62,11 +62,11 @@ cat > "$ANLAGE_REGELUNGSTEXT_COMBINED_XSD" <<EOF
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <xs:import
     namespace="http://rechtsinformationen.bund.de/schema/norm/0.1"
-    schemaLocation="$XSD_DIR/norm-offenestruktur.xsd"
+    schemaLocation="$SCHEMA_DIR/norm-offenestruktur.xsd"
   />
   <xs:import
     namespace="http://rechtsinformationen.bund.de/schema/norm-metadata/0.1"
-    schemaLocation="$XSD_DIR/norm-metadata.xsd"
+    schemaLocation="$SCHEMA_DIR/norm-metadata.xsd"
   />
 </xs:schema>
 EOF
@@ -77,15 +77,15 @@ cat > "$RECHTSETZUNGSDOKUMENT_COMBINED_XSD" <<EOF
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <xs:import
     namespace="http://rechtsinformationen.bund.de/schema/norm/0.1"
-    schemaLocation="$XSD_DIR/norm-rechtsetzungsdokument.xsd"
+    schemaLocation="$SCHEMA_DIR/norm-rechtsetzungsdokument.xsd"
   />
   <xs:import
     namespace="http://MetadatenRechtsetzungsdokument.LegalDocML.de/1.9/"
-    schemaLocation="$XSD_DIR/legalDocML.de/legalDocML.de-metadaten-rechtsetzungsdokument.xsd"
+    schemaLocation="$SCHEMA_DIR/legalDocML.de/legalDocML.de-metadaten-rechtsetzungsdokument.xsd"
   />
   <xs:import
     namespace="http://rechtsinformationen.bund.de/schema/norm-metadata/0.1"
-    schemaLocation="$XSD_DIR/norm-metadata.xsd"
+    schemaLocation="$SCHEMA_DIR/norm-metadata.xsd"
   />
 </xs:schema>
 EOF
