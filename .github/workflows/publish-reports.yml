@@ -18,7 +18,7 @@ jobs:
         with:
           path: ris-xml-schema
       - name: Add to report
-        uses: digitalservicebund/add-ris-report@86b71289915209146955d6521bb7e4513685414d
+        uses: digitalservicebund/add-ris-report@2e053ee44858cb9d29768c419190db30a234d744
         with:
           filePath: ris-xml-schema/adr
           destinationDir: adr/ris-xml-schema
