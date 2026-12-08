@@ -35,6 +35,10 @@ Als Konvention werden die folgenden URIs für Namespaces verwendet:
 | `http://Inhaltsdaten.LegalDocML.de/1.9/`        | `http://rechtsinformationen.bund.de/schema/norm/0.1`          |
 | `http://www.ris.bund.de/grammatiken/metadaten/` | `http://rechtsinformationen.bund.de/schema/norm-metadata/0.1` |
 
+### Anpassung des FRBRAuthor
+
+Für den `//akn:FRBRManifestation/akn:FRBRAuthor` wird statt dem Wert `recht.bund.de/…` auf die `akn:TLCOrganization` der Rechtsinformationen des Bundes verwiesen. Der Typ `eIdLiterals.verweisOrganisation` wurde entsprechend angepasst.
+
 ### Anpassungen der Schematron Regeln
 
 - Schematron Regel SCH-00660-015 wurde entfernt
