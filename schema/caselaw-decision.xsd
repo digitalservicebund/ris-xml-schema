@@ -43,7 +43,7 @@
           <xs:attribute
             name="name"
             type="xs:string"
-            fixed="/akn/ontology/de/concept/documenttype/bund/rechtsprechung/entscheidung"
+            fixed="/akn/ontology/concepts/de/bund/documenttypes/rechtsprechung/entscheidung"
             use="required"
           />
         </xs:restriction>

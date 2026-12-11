@@ -4,7 +4,7 @@
   xmlns:ris="http://rechtsinformationen.bund.de/schema/ris/0.1"
 >
   <akn:doc
-    name="/akn/ontology/de/concept/documenttype/bund/literatur/unselbststaendig"
+    name="/akn/ontology/concepts/de/bund/documenttypes/literaturnachweis/unselbststaendig"
   >
     <akn:meta>
       <akn:identification source="#ris">
@@ -339,11 +339,6 @@
           eId="rechtsinformationen-des-bundes"
           href="/akn/ontology/organizations/de/bund/rechtsinformationen-des-bundes"
           showAs="Rechtsinformationen des Bundes"
-        />
-        <akn:TLCRole
-          eId="verfasser"
-          href="/akn/ontology/roles/de/ris/literatur/verfasser"
-          showAs="Verfasser"
         />
       </akn:references>
       <akn:proprietary source="#ris">

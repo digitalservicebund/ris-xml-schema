@@ -4,7 +4,7 @@
   xmlns:ris="http://rechtsinformationen.bund.de/schema/ris/0.1"
 >
   <akn:doc
-    name="/akn/ontology/de/concept/documenttype/bund/verwaltungsvorschrift"
+    name="/akn/ontology/concepts/de/bund/documenttypes/verwaltungsvorschrift"
   >
     <akn:meta>
       <akn:identification source="#rechtsinformationen-des-bundes">
