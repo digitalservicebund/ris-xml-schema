@@ -5,7 +5,7 @@
   xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 https://docs.oasis-open.org/legaldocml/akn-core/v2.0/cs01/part2-specs/schemas/akomantoso30.xsd"
 >
   <akn:judgment
-    name="/akn/ontology/de/concept/documenttype/bund/rechtsprechung/entscheidung"
+    name="/akn/ontology/concepts/de/bund/documenttypes/rechtsprechung/entscheidung"
   >
     <akn:meta>
       <akn:identification source="#ris">
@@ -51,12 +51,12 @@
       <akn:references source="#ris">
         <akn:TLCOrganization
           eId="ris"
-          href="/akn/ontology/organizations/de/ris/rechtsinformationssystem-des-bundes"
+          href="/akn/ontology/organizations/de/bund/rechtsinformationssystem-des-bundes"
           showAs="Rechtsinformationssystem des Bundes"
         />
         <akn:TLCOrganization
           eId="organisation-gericht-tribunal-administratif-nantes"
-          href="/akn/ontology/organizations/de/ris/gericht/tribunal-administratif-nantes"
+          href="/akn/ontology/organizations/de/bund/gerichte/tribunal-administratif-nantes"
           showAs="Tribunal Administratif Nantes"
         />
       </akn:references>
