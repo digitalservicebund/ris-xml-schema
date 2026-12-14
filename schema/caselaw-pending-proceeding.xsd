@@ -43,7 +43,7 @@
           <xs:attribute
             name="name"
             type="xs:string"
-            fixed="/akn/ontology/concepts/de/bund/documenttypes/rechtsprechung/anhaengiges-verfahren"
+            fixed="/akn/ontology/concepts/de/bund/dokumentarten/rechtsprechung/anhaengiges-verfahren"
             use="required"
           />
         </xs:restriction>

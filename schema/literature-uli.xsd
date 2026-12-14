@@ -49,7 +49,7 @@
           <xs:attribute
             name="name"
             type="xs:string"
-            fixed="/akn/ontology/concepts/de/bund/documenttypes/literaturnachweis/unselbststaendig"
+            fixed="/akn/ontology/concepts/de/bund/dokumentarten/literaturnachweis/unselbststaendig"
             use="required"
           />
         </xs:restriction>

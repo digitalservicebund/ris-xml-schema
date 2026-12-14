@@ -4,43 +4,43 @@ Dokumentation für Ontologie-Werte die in den Schemas verwendet werden.
 
 Grundsätzlich:
 
-- lowercase
+- Es werden nur Kleinbuchstaben verwendet
 - Umlaute werden ersetzt (`ä` -> `ae`, `ü` -> `ue`, `ö` -> `oe`, `ß` -> `ss`)
 - Leerzeichen werden durch `-` ersetzt
 - Sonderzeichen (außer `-`) werden entfernt
 
-## Dokumenttyp
+## Dokumentart
 
-Wird in `akn:doc` bzw. `akn:judgment` genutzt um den genauen Dokumenttyp anzugeben.
+Wird in `akn:doc` bzw. `akn:judgment` genutzt um die genaue Dokumentart anzugeben.
 
 ### Rechtsprechung (Entscheidung)
 
 ```
-/akn/ontology/concepts/de/bund/documenttypes/rechtsprechung/entscheidung
+/akn/ontology/concepts/de/bund/dokumentarten/rechtsprechung/entscheidung
 ```
 
 ### Rechtsprechung (Anhängiges Verfahren)
 
 ```
-/akn/ontology/concepts/de/bund/documenttypes/rechtsprechung/anhaengiges-verfahren
+/akn/ontology/concepts/de/bund/dokumentarten/rechtsprechung/anhaengiges-verfahren
 ```
 
-### unselbstständige Literatur
+### Unselbstständige Literaturnachweise
 
 ```
-/akn/ontology/concepts/de/bund/documenttypes/literaturnachweis/unselbststaendig
+/akn/ontology/concepts/de/bund/dokumentarten/literaturnachweis/unselbststaendig
 ```
 
-### selbstständige Literatur
+### Selbstständige Literaturnachweise
 
 ```
-/akn/ontology/concepts/de/bund/documenttypes/literaturnachweis/selbststaendig
+/akn/ontology/concepts/de/bund/dokumentarten/literaturnachweis/selbststaendig
 ```
 
 ### Verwaltungsvorschrift
 
 ```
-/akn/ontology/concepts/de/bund/documenttypes/verwaltungsvorschrift
+/akn/ontology/concepts/de/bund/dokumentarten/verwaltungsvorschrift
 ```
 
 ## Gericht
