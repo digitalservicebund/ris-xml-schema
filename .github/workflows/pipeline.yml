@@ -46,7 +46,7 @@ jobs:
       - name: Check format
         run: npm run format:check
       - name: Send status to Slack
-        uses: digitalservicebund/notify-on-failure-gha@b8fdda76a38fa8e94cf623ebdd03e4570bc4ceb0 # v1.9.0
+        uses: digitalservicebund/notify-on-failure-gha@13f4beb1ff65d1161a68ee2a71621ecfbb830e9f # v1.10.0
         if: ${{ failure() && github.ref == 'refs/heads/main' }}
         with:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
@@ -80,7 +80,7 @@ jobs:
       - name: Check caselaw samples against schema
         run: npm run test
       - name: Send status to Slack
-        uses: digitalservicebund/notify-on-failure-gha@b8fdda76a38fa8e94cf623ebdd03e4570bc4ceb0 # v1.9.0
+        uses: digitalservicebund/notify-on-failure-gha@13f4beb1ff65d1161a68ee2a71621ecfbb830e9f # v1.10.0
         if: ${{ failure() && github.ref == 'refs/heads/main' }}
         with:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
@@ -97,13 +97,13 @@ jobs:
           distribution: "temurin"
           cache: gradle
       - name: Validate Gradle wrapper
-        uses: gradle/actions/wrapper-validation@8da46b539cd8fe6ab27ca75128919a18d757604c
+        uses: gradle/actions/wrapper-validation@e8fca55a592a1b6a1217db26eec54c8faaf5aceb
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb
       - name: Build with Gradle
         run: ./gradlew build
       - name: Send status to Slack
-        uses: digitalservicebund/notify-on-failure-gha@b8fdda76a38fa8e94cf623ebdd03e4570bc4ceb0 # v1.9.0
+        uses: digitalservicebund/notify-on-failure-gha@13f4beb1ff65d1161a68ee2a71621ecfbb830e9f # v1.10.0
         if: ${{ failure() && github.ref == 'refs/heads/main' }}
         with:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
