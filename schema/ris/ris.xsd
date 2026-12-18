@@ -8,7 +8,7 @@
 >
   <xs:annotation>
     <xs:documentation xml:lang="de">
-      Allgemeine Elemente für die Schemas für die verschiedenen Dokumente des Rechtsinformationssystems.
+      Allgemeine Elemente für die Schemas für die verschiedenen Dokumente der Rechtsinformationen des Bundes.
 
       Dies beinhaltet nicht die Elemente für das Normen-Schema. Diese werden in LegalDocMl.de definiert.
 
@@ -1218,7 +1218,7 @@
   <xs:simpleType name="risURI">
     <xs:annotation>
       <xs:documentation xml:lang="de">
-        URI für einen Verweis auf ein Dokument im Rechtsinformationssystem.
+        URI für einen Verweis auf ein Dokument in den Rechtsinformationen des Bundes.
       </xs:documentation>
     </xs:annotation>
     <xs:restriction base="xs:anyURI">

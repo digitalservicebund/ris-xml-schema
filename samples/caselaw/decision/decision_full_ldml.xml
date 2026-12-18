@@ -9,7 +9,7 @@
     name="/akn/ontology/concepts/de/bund/dokumentarten/rechtsprechung/entscheidung"
   >
     <akn:meta>
-      <akn:identification source="#ris">
+      <akn:identification source="#rechtsinformationen-des-bundes">
         <akn:FRBRWork>
           <akn:FRBRthis value="YYTestDoc0013" />
           <akn:FRBRuri value="YYTestDoc0013" />
@@ -46,7 +46,7 @@
           <akn:FRBRauthor href="#organisation-dokumentationsstelle-bverwg" />
         </akn:FRBRManifestation>
       </akn:identification>
-      <akn:classification source="#ris">
+      <akn:classification source="#rechtsinformationen-des-bundes">
         <akn:keyword
           ris:domainTerm="Schlagwort"
           dictionary=""
@@ -54,8 +54,8 @@
           value="keyword test"
         />
       </akn:classification>
-      <akn:analysis source="#ris">
-        <akn:otherReferences source="#ris">
+      <akn:analysis source="#rechtsinformationen-des-bundes">
+        <akn:otherReferences source="#rechtsinformationen-des-bundes">
           <akn:implicitReference ris:domainTerm="Rechtszug">
             <ris:vorgehendeEntscheidung domainTerm="Vorgehende Entscheidung">
               <ris:referenzURI
@@ -345,7 +345,7 @@
             </ris:referenzSelbststaendigeLiteratur>
           </akn:implicitReference>
         </akn:otherReferences>
-        <akn:otherAnalysis source="#ris">
+        <akn:otherAnalysis source="#rechtsinformationen-des-bundes">
           <ris:dokumentarischeKurztexte domainTerm="Dokumentarische Kurztexte">
             <ris:entscheidungsnamen domainTerm="Entscheidungsnamen">
               <ris:entscheidungsname
@@ -369,11 +369,11 @@
           </ris:dokumentarischeKurztexte>
         </akn:otherAnalysis>
       </akn:analysis>
-      <akn:references source="#ris">
+      <akn:references source="#rechtsinformationen-des-bundes">
         <akn:TLCOrganization
-          eId="ris"
-          href="/akn/ontology/organizations/de/bund/rechtsinformationssystem-des-bundes"
-          showAs="Rechtsinformationssystem des Bundes"
+          eId="rechtsinformationen-des-bundes"
+          href="/akn/ontology/organizations/de/bund/rechtsinformationen-des-bundes"
+          showAs="Rechtsinformationen des Bundes"
         />
         <akn:TLCOrganization
           eId="organisation-dokumentationsstelle-bverwg"
@@ -386,7 +386,7 @@
           showAs="AG Aachen"
         />
       </akn:references>
-      <akn:proprietary source="#ris">
+      <akn:proprietary source="#rechtsinformationen-des-bundes">
         <ris:meta>
           <ris:dokumenttyp
             domainTerm="Dokumenttyp"

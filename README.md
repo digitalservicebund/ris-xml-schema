@@ -1,6 +1,6 @@
-# XML-schema for the Rechtsinformationssystem
+# XML schema for the Rechtsinformationen des Bundes
 
-This repo contains the XML-Schema files for the XML-files produced by the Rechtsinformationssystem.
+This repo contains the XML-Schema files for the XML-files produced by the Rechtsinformationen des Bundes.
 
 ## Getting started
 

@@ -8,7 +8,7 @@
     name="/akn/ontology/concepts/de/bund/dokumentarten/rechtsprechung/entscheidung"
   >
     <akn:meta>
-      <akn:identification source="#ris">
+      <akn:identification source="#rechtsinformationen-des-bundes">
         <akn:FRBRWork>
           <akn:FRBRthis value="testDocumentNumber" />
           <akn:FRBRuri value="testDocumentNumber" />
@@ -48,11 +48,11 @@
           <akn:FRBRauthor href="#dokumentationsstelle" />
         </akn:FRBRManifestation>
       </akn:identification>
-      <akn:references source="#ris">
+      <akn:references source="#rechtsinformationen-des-bundes">
         <akn:TLCOrganization
-          eId="ris"
-          href="/akn/ontology/organizations/de/bund/rechtsinformationssystem-des-bundes"
-          showAs="Rechtsinformationssystem des Bundes"
+          eId="rechtsinformationen-des-bundes"
+          href="/akn/ontology/organizations/de/bund/rechtsinformationen-des-bundes"
+          showAs="Rechtsinformationen des Bundes"
         />
         <akn:TLCOrganization
           eId="organisation-gericht-tribunal-administratif-nantes"
@@ -60,7 +60,7 @@
           showAs="Tribunal Administratif Nantes"
         />
       </akn:references>
-      <akn:proprietary source="#ris">
+      <akn:proprietary source="#rechtsinformationen-des-bundes">
         <ris:meta>
           <ris:dokumenttyp eId="dokumenttyp" domainTerm="Dokumenttyp">
             testDocumentTypeAbbreviation
