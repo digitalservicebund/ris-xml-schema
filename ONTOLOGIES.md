@@ -85,13 +85,15 @@ Bundesgerichte
 - Bundesministerium der Justiz und für Verbraucherschutz:
   `/akn/ontology/organizations/de/bund/normgeber/bundesministerium-der-justiz-und-fuer-verbraucherschutz`
 
-## Rechtsinformationssystem des Bundes
+## Rechtsinformationen des Bundes
 
 ```
-/akn/ontology/organizations/de/bund/rechtsinformationssystem-des-bundes
+/akn/ontology/organizations/de/bund/rechtsinformationen-des-bundes
 ```
 
-Für `source`-Angaben wollen wir auf das Rechtsinformationssystem des Bundes selbst verweisen.
+Für `source`-Angaben wollen wir auf die Rechtsinformationen des Bundes selbst verweisen. Die zugehörige
+`akn:TLCOrganization` hat die `eId` `rechtsinformationen-des-bundes`, referenziert wird sie über
+`#rechtsinformationen-des-bundes`.
 
 ## TODOs
 

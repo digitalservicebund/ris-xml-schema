@@ -7,7 +7,7 @@
     name="/akn/ontology/concepts/de/bund/dokumentarten/literaturnachweis/selbststaendig"
   >
     <akn:meta>
-      <akn:identification source="#ris">
+      <akn:identification source="#rechtsinformationen-des-bundes">
         <akn:FRBRWork>
           <akn:FRBRthis value="TODO" />
           <akn:FRBRuri value="TODO" />
@@ -82,14 +82,14 @@
           value="Soziologie"
         />
       </akn:classification>
-      <akn:references source="#ris">
+      <akn:references source="#rechtsinformationen-des-bundes">
         <akn:TLCOrganization
           eId="rechtsinformationen-des-bundes"
           href="/akn/ontology/organizations/de/bund/rechtsinformationen-des-bundes"
           showAs="Rechtsinformationen des Bundes"
         />
       </akn:references>
-      <akn:proprietary source="#ris">
+      <akn:proprietary source="#rechtsinformationen-des-bundes">
         <ris:meta>
           <ris:abweichendeDokumentnummern
             domainTerm="Abweichende Dokumentnummern"

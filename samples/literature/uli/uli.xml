@@ -7,7 +7,7 @@
     name="/akn/ontology/concepts/de/bund/dokumentarten/literaturnachweis/unselbststaendig"
   >
     <akn:meta>
-      <akn:identification source="#ris">
+      <akn:identification source="#rechtsinformationen-des-bundes">
         <akn:FRBRWork>
           <akn:FRBRthis value="TODO" />
           <akn:FRBRuri value="TODO" />
@@ -294,8 +294,8 @@
           value="Zustandekommen"
         />
       </akn:classification>
-      <akn:analysis source="#ris">
-        <akn:otherReferences source="#ris">
+      <akn:analysis source="#rechtsinformationen-des-bundes">
+        <akn:otherReferences source="#rechtsinformationen-des-bundes">
           <akn:implicitReference showAs="SGB 5, § 28 Abs 3">
             <ris:referenzNorm domainTerm="Norm">
               <ris:abkuerzung domainTerm="Abkürzung">SGB 5</ris:abkuerzung>
@@ -334,14 +334,14 @@
           </akn:implicitReference>
         </akn:otherReferences>
       </akn:analysis>
-      <akn:references source="#ris">
+      <akn:references source="#rechtsinformationen-des-bundes">
         <akn:TLCOrganization
           eId="rechtsinformationen-des-bundes"
           href="/akn/ontology/organizations/de/bund/rechtsinformationen-des-bundes"
           showAs="Rechtsinformationen des Bundes"
         />
       </akn:references>
-      <akn:proprietary source="#ris">
+      <akn:proprietary source="#rechtsinformationen-des-bundes">
         <ris:meta>
           <ris:abweichendeDokumentnummern
             domainTerm="Abweichende Dokumentnummern"
